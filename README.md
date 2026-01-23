@@ -14,6 +14,11 @@ This application enables users to capture and compare physical environments over
 - **Temporal Visualization**: Seamlessly transition between different scan timestamps using a slider interface
 - **On-Device Storage**: All recordings saved directly to the VR device for portability
 
+
+## How to use
+
+Just install the provided ``` ChangeDetection.apk ``` file onto the VR Device and Start the application
+
 ## Application Workflow
 
 ### 1. Recording Phase (Data Capture)
